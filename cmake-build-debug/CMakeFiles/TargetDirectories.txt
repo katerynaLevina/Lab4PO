@@ -1,3 +1,4 @@
-C:/Users/Katy/CLionProjects/Lab4PO/cmake-build-debug/CMakeFiles/Lab4PO.dir
+C:/Users/Katy/CLionProjects/Lab4PO/cmake-build-debug/CMakeFiles/Server_App.dir
+C:/Users/Katy/CLionProjects/Lab4PO/cmake-build-debug/CMakeFiles/Client_App.dir
 C:/Users/Katy/CLionProjects/Lab4PO/cmake-build-debug/CMakeFiles/edit_cache.dir
 C:/Users/Katy/CLionProjects/Lab4PO/cmake-build-debug/CMakeFiles/rebuild_cache.dir
